@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T05:40:30Z",
+  "updatedAt": "2026-12-21T06:06:48Z",
   "categories": [
     {
       "id": "ai",
@@ -33,7 +33,7 @@
       "count": 34,
       "pruned": 0,
       "sha256": "d218bf05ccd3fb9f",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/openai.arrs",
       "listUrl": "https://rules.oiilink.com/rules/openai.list",
       "sources": [
@@ -49,7 +49,7 @@
       "count": 3,
       "pruned": 0,
       "sha256": "c196c22a53e1ce7b",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/claude.arrs",
       "listUrl": "https://rules.oiilink.com/rules/claude.list",
       "sources": [
@@ -65,7 +65,7 @@
       "count": 13,
       "pruned": 0,
       "sha256": "dc882359cf216e9f",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/gemini.arrs",
       "listUrl": "https://rules.oiilink.com/rules/gemini.list",
       "sources": [
@@ -81,7 +81,7 @@
       "count": 30,
       "pruned": 0,
       "sha256": "29b1cbb60d96f47f",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/wechat.arrs",
       "listUrl": "https://rules.oiilink.com/rules/wechat.list",
       "sources": [
@@ -97,7 +97,7 @@
       "count": 35,
       "pruned": 0,
       "sha256": "4a8a84f83a1a438f",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/telegram.arrs",
       "listUrl": "https://rules.oiilink.com/rules/telegram.list",
       "sources": [
@@ -113,7 +113,7 @@
       "count": 33,
       "pruned": 0,
       "sha256": "a437d831e12aa2ae",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/twitter.arrs",
       "listUrl": "https://rules.oiilink.com/rules/twitter.list",
       "sources": [
@@ -129,7 +129,7 @@
       "count": 695,
       "pruned": 0,
       "sha256": "2bdb91f80de7acbd",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/google.arrs",
       "listUrl": "https://rules.oiilink.com/rules/google.list",
       "sources": [
@@ -145,7 +145,7 @@
       "count": 31,
       "pruned": 0,
       "sha256": "3b18ad5912d7a0bc",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/github.arrs",
       "listUrl": "https://rules.oiilink.com/rules/github.list",
       "sources": [
@@ -158,10 +158,10 @@
       "category": "global",
       "description": "iCloud、App Store 与系统更新直连",
       "action": "direct",
-      "count": 20,
+      "count": 1579,
       "pruned": 0,
-      "sha256": "09e7966059c56a42",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "sha256": "cbf02e3d76782c30",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/apple.arrs",
       "listUrl": "https://rules.oiilink.com/rules/apple.list",
       "sources": [
@@ -177,7 +177,7 @@
       "count": 183,
       "pruned": 0,
       "sha256": "1d5878020b5007ca",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/youtube.arrs",
       "listUrl": "https://rules.oiilink.com/rules/youtube.list",
       "sources": [
@@ -193,7 +193,7 @@
       "count": 1155,
       "pruned": 1,
       "sha256": "225f7da155f2b4c8",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/netflix.arrs",
       "listUrl": "https://rules.oiilink.com/rules/netflix.list",
       "sources": [
@@ -209,7 +209,7 @@
       "count": 29,
       "pruned": 0,
       "sha256": "0248a21e16d2c35a",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/spotify.arrs",
       "listUrl": "https://rules.oiilink.com/rules/spotify.list",
       "sources": [
@@ -222,10 +222,10 @@
       "category": "media",
       "description": "Disney+、HBO、BBC、TikTok 等主流海外影音",
       "action": "policy",
-      "count": 951,
+      "count": 2262,
       "pruned": 0,
-      "sha256": "f536e931792cedbc",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "sha256": "9e07113b2528f78e",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/streaming.arrs",
       "listUrl": "https://rules.oiilink.com/rules/streaming.list",
       "sources": [
@@ -236,12 +236,12 @@
       "id": "china",
       "name": "中国大陆直连",
       "category": "routing",
-      "description": "国内常用域名与 GEOIP,CN 归属直连（专为 iOS 内存优化）",
+      "description": "国内主流域名与 GEOIP,CN 归属直连（专为 iOS 内存优化）",
       "action": "direct",
-      "count": 8309,
+      "count": 3722,
       "pruned": 0,
-      "sha256": "691f3c1843dc6ff8",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "sha256": "5f2ffe5290340cdd",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/china.arrs",
       "listUrl": "https://rules.oiilink.com/rules/china.list",
       "sources": [
@@ -257,7 +257,7 @@
       "count": 998,
       "pruned": 0,
       "sha256": "0ce30a5ff3f29e3e",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/proxy.arrs",
       "listUrl": "https://rules.oiilink.com/rules/proxy.list",
       "sources": [
@@ -270,10 +270,10 @@
       "category": "routing",
       "description": "常见应用广告与追踪域名拦截（iOS 轻量版）",
       "action": "reject",
-      "count": 374,
+      "count": 38066,
       "pruned": 0,
-      "sha256": "dcea02678c4e98a7",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "sha256": "48b410854754dcf4",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/advertising.arrs",
       "listUrl": "https://rules.oiilink.com/rules/advertising.list",
       "sources": [
@@ -289,7 +289,7 @@
       "count": 143,
       "pruned": 0,
       "sha256": "55ee3bfa83745f89",
-      "updatedAt": "2026-12-21T05:40:30Z",
+      "updatedAt": "2026-12-21T06:06:48Z",
       "url": "https://rules.oiilink.com/rules/lan.arrs",
       "listUrl": "https://rules.oiilink.com/rules/lan.list",
       "sources": [

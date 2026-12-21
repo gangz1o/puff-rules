@@ -134,8 +134,13 @@
       "category": "global",
       "description": "iCloud、App Store 与系统更新直连",
       "action": "direct",
-      "minRules": 10,
+      "minRules": 500,
       "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "domainset",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Apple/Apple_Domain.list"
+        },
         {
           "repo": "blackmatrix7/ios_rule_script",
           "format": "list",
@@ -194,8 +199,13 @@
       "category": "media",
       "description": "Disney+、HBO、BBC、TikTok 等主流海外影音",
       "action": "policy",
-      "minRules": 100,
+      "minRules": 500,
       "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "domainset",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/GlobalMedia/GlobalMedia_Domain.list"
+        },
         {
           "repo": "blackmatrix7/ios_rule_script",
           "format": "list",
@@ -207,17 +217,22 @@
       "id": "china",
       "name": "中国大陆直连",
       "category": "routing",
-      "description": "国内常用域名与 GEOIP,CN 归属直连（专为 iOS 内存优化）",
+      "description": "国内主流域名与 GEOIP,CN 归属直连（专为 iOS 内存优化）",
       "action": "direct",
-      "minRules": 200,
+      "minRules": 1000,
       "extraRules": [
         ["GEOIP", "CN"]
       ],
       "sources": [
         {
           "repo": "blackmatrix7/ios_rule_script",
+          "format": "domainset",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/China/China_Domain.list"
+        },
+        {
+          "repo": "blackmatrix7/ios_rule_script",
           "format": "list",
-          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaMax/ChinaMax_No_IPv6.list"
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/China/China.list"
         }
       ]
     },
@@ -242,8 +257,13 @@
       "category": "routing",
       "description": "常见应用广告与追踪域名拦截（iOS 轻量版）",
       "action": "reject",
-      "minRules": 200,
+      "minRules": 1000,
       "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "domainset",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AdvertisingLite/AdvertisingLite_Domain.list"
+        },
         {
           "repo": "blackmatrix7/ios_rule_script",
           "format": "list",
