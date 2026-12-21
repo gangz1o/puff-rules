@@ -1,0 +1,273 @@
+{
+  "baseUrl": "https://rules.oiilink.com",
+  "categories": [
+    { "id": "ai", "name": "AI 服务" },
+    { "id": "social", "name": "社交通讯" },
+    { "id": "global", "name": "国际服务" },
+    { "id": "media", "name": "影音流媒体" },
+    { "id": "routing", "name": "基础分流" }
+  ],
+  "rulesets": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "category": "ai",
+      "description": "ChatGPT、OpenAI API 与相关域名",
+      "action": "policy",
+      "minRules": 10,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/OpenAI/OpenAI.list"
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "category": "ai",
+      "description": "Anthropic Claude 网页端与 API",
+      "action": "policy",
+      "minRules": 3,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Claude/Claude.list"
+        }
+      ]
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "category": "ai",
+      "description": "Google Gemini、AI Studio 与 DeepMind",
+      "action": "policy",
+      "minRules": 5,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Gemini/Gemini.list"
+        }
+      ]
+    },
+    {
+      "id": "wechat",
+      "name": "微信直连",
+      "category": "social",
+      "description": "微信与腾讯通讯核心域名直连",
+      "action": "direct",
+      "minRules": 10,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/WeChat/WeChat.list"
+        }
+      ]
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "category": "social",
+      "description": "Telegram 域名与官方 IP 网段",
+      "action": "policy",
+      "minRules": 15,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Telegram/Telegram.list"
+        }
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "X / Twitter",
+      "category": "social",
+      "description": "X (Twitter) 域名与媒体加速域名",
+      "action": "policy",
+      "minRules": 10,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Twitter/Twitter.list"
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google 服务",
+      "category": "global",
+      "description": "Google 搜索、Gmail、Cloud 与常用服务",
+      "action": "policy",
+      "minRules": 50,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Google/Google.list"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "category": "global",
+      "description": "GitHub 代码托管、Raw 与 Releases",
+      "action": "policy",
+      "minRules": 10,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/GitHub/GitHub.list"
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple 服务",
+      "category": "global",
+      "description": "iCloud、App Store 与系统更新直连",
+      "action": "direct",
+      "minRules": 10,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Apple/Apple.list"
+        }
+      ]
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "category": "media",
+      "description": "YouTube 视频播放与媒体流",
+      "action": "policy",
+      "minRules": 10,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/YouTube/YouTube.list"
+        }
+      ]
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "category": "media",
+      "description": "Netflix 流媒体域名与 CDN 网段",
+      "action": "policy",
+      "minRules": 10,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Netflix/Netflix.list"
+        }
+      ]
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "category": "media",
+      "description": "Spotify 音乐流与音频分发",
+      "action": "policy",
+      "minRules": 5,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Spotify/Spotify.list"
+        }
+      ]
+    },
+    {
+      "id": "streaming",
+      "name": "国际流媒体合集",
+      "category": "media",
+      "description": "Disney+、HBO、BBC、TikTok 等主流海外影音",
+      "action": "policy",
+      "minRules": 100,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/GlobalMedia/GlobalMedia.list"
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "中国大陆直连",
+      "category": "routing",
+      "description": "国内常用域名与 GEOIP,CN 归属直连（专为 iOS 内存优化）",
+      "action": "direct",
+      "minRules": 200,
+      "extraRules": [
+        ["GEOIP", "CN"]
+      ],
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaMax/ChinaMax_No_IPv6.list"
+        }
+      ]
+    },
+    {
+      "id": "proxy",
+      "name": "常用海外代理",
+      "category": "routing",
+      "description": "主流海外受限站点与服务域名集（iOS 精简版）",
+      "action": "policy",
+      "minRules": 500,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ProxyLite/ProxyLite.list"
+        }
+      ]
+    },
+    {
+      "id": "advertising",
+      "name": "广告与追踪拦截",
+      "category": "routing",
+      "description": "常见应用广告与追踪域名拦截（iOS 轻量版）",
+      "action": "reject",
+      "minRules": 200,
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AdvertisingLite/AdvertisingLite.list"
+        }
+      ]
+    },
+    {
+      "id": "lan",
+      "name": "局域网直连",
+      "category": "routing",
+      "description": "本地局域网域名、保留 IP 与 GEOIP,PRIVATE 直连",
+      "action": "direct",
+      "minRules": 10,
+      "extraRules": [
+        ["GEOIP", "PRIVATE"]
+      ],
+      "sources": [
+        {
+          "repo": "blackmatrix7/ios_rule_script",
+          "format": "list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Lan/Lan.list"
+        }
+      ]
+    }
+  ]
+}

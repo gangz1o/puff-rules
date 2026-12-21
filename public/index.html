@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puff Rules · 每日自动更新规则集</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f2f2f7; --card: #ffffff; --ink: #111827; --sub: #6b7280; --bd: rgba(15,23,42,.08); --acc: #007aff; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #000000; --card: #1c1c1e; --ink: #f5f5f7; --sub: #98989f; --bd: rgba(255,255,255,.1); --acc: #0a84ff; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--ink); }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 16px 48px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 20px; }
+    h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+    .sub { color: var(--sub); font-size: 13px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+    .card { background: var(--card); border: 0.5px solid var(--bd); border-radius: 18px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .name { font-weight: 600; font-size: 15px; }
+    .cat { font-size: 11px; color: var(--sub); margin-left: 6px; }
+    .badge { font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 6px; }
+    .desc { margin: 0; font-size: 12.5px; color: var(--sub); line-height: 1.45; }
+    .meta { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--sub); margin-top: auto; padding-top: 4px; }
+    .links { display: flex; gap: 8px; }
+    a { color: var(--acc); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Puff Rules</h1>
+        <div class="sub">每日自动采集、去重、剪枝的 Puff 精选分流规则集</div>
+      </div>
+      <div class="sub">更新于 2026-12-21T05:40:30Z · <a href="/catalog.json">catalog.json</a></div>
+    </header>
+    <div class="grid">
+      
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">OpenAI</span>
+                  <span class="cat">AI 服务</span>
+                </div>
+                <span class="badge" style="background:#EEF2FF;color:#4338CA">PROXY</span>
+              </div>
+              <p class="desc">ChatGPT、OpenAI API 与相关域名</p>
+              <div class="meta">
+                <span>34 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/openai.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/openai.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">Claude</span>
+                  <span class="cat">AI 服务</span>
+                </div>
+                <span class="badge" style="background:#EEF2FF;color:#4338CA">PROXY</span>
+              </div>
+              <p class="desc">Anthropic Claude 网页端与 API</p>
+              <div class="meta">
+                <span>3 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/claude.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/claude.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">Gemini</span>
+                  <span class="cat">AI 服务</span>
+                </div>
+                <span class="badge" style="background:#EEF2FF;color:#4338CA">PROXY</span>
+              </div>
+              <p class="desc">Google Gemini、AI Studio 与 DeepMind</p>
+              <div class="meta">
+                <span>13 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/gemini.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/gemini.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">微信直连</span>
+                  <span class="cat">社交通讯</span>
+                </div>
+                <span class="badge" style="background:#E9FBF0;color:#15803D">DIRECT</span>
+              </div>
+              <p class="desc">微信与腾讯通讯核心域名直连</p>
+              <div class="meta">
+                <span>30 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/wechat.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/wechat.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">Telegram</span>
+                  <span class="cat">社交通讯</span>
+                </div>
+                <span class="badge" style="background:#EEF2FF;color:#4338CA">PROXY</span>
+              </div>
+              <p class="desc">Telegram 域名与官方 IP 网段</p>
+              <div class="meta">
+                <span>35 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/telegram.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/telegram.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">X / Twitter</span>
+                  <span class="cat">社交通讯</span>
+                </div>
+                <span class="badge" style="background:#EEF2FF;color:#4338CA">PROXY</span>
+              </div>
+              <p class="desc">X (Twitter) 域名与媒体加速域名</p>
+              <div class="meta">
+                <span>33 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/twitter.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/twitter.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">Google 服务</span>
+                  <span class="cat">国际服务</span>
+                </div>
+                <span class="badge" style="background:#EEF2FF;color:#4338CA">PROXY</span>
+              </div>
+              <p class="desc">Google 搜索、Gmail、Cloud 与常用服务</p>
+              <div class="meta">
+                <span>695 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/google.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/google.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">GitHub</span>
+                  <span class="cat">国际服务</span>
+                </div>
+                <span class="badge" style="background:#EEF2FF;color:#4338CA">PROXY</span>
+              </div>
+              <p class="desc">GitHub 代码托管、Raw 与 Releases</p>
+              <div class="meta">
+                <span>31 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/github.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/github.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">Apple 服务</span>
+                  <span class="cat">国际服务</span>
+                </div>
+                <span class="badge" style="background:#E9FBF0;color:#15803D">DIRECT</span>
+              </div>
+              <p class="desc">iCloud、App Store 与系统更新直连</p>
+              <div class="meta">
+                <span>20 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/apple.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/apple.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">YouTube</span>
+                  <span class="cat">影音流媒体</span>
+                </div>
+                <span class="badge" style="background:#EEF2FF;color:#4338CA">PROXY</span>
+              </div>
+              <p class="desc">YouTube 视频播放与媒体流</p>
+              <div class="meta">
+                <span>183 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/youtube.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/youtube.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">Netflix</span>
+                  <span class="cat">影音流媒体</span>
+                </div>
+                <span class="badge" style="background:#EEF2FF;color:#4338CA">PROXY</span>
+              </div>
+              <p class="desc">Netflix 流媒体域名与 CDN 网段</p>
+              <div class="meta">
+                <span>1,155 条规则（剪枝 -1）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/netflix.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/netflix.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">Spotify</span>
+                  <span class="cat">影音流媒体</span>
+                </div>
+                <span class="badge" style="background:#EEF2FF;color:#4338CA">PROXY</span>
+              </div>
+              <p class="desc">Spotify 音乐流与音频分发</p>
+              <div class="meta">
+                <span>29 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/spotify.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/spotify.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">国际流媒体合集</span>
+                  <span class="cat">影音流媒体</span>
+                </div>
+                <span class="badge" style="background:#EEF2FF;color:#4338CA">PROXY</span>
+              </div>
+              <p class="desc">Disney+、HBO、BBC、TikTok 等主流海外影音</p>
+              <div class="meta">
+                <span>951 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/streaming.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/streaming.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">中国大陆直连</span>
+                  <span class="cat">基础分流</span>
+                </div>
+                <span class="badge" style="background:#E9FBF0;color:#15803D">DIRECT</span>
+              </div>
+              <p class="desc">国内常用域名与 GEOIP,CN 归属直连（专为 iOS 内存优化）</p>
+              <div class="meta">
+                <span>8,309 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/china.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/china.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">常用海外代理</span>
+                  <span class="cat">基础分流</span>
+                </div>
+                <span class="badge" style="background:#EEF2FF;color:#4338CA">PROXY</span>
+              </div>
+              <p class="desc">主流海外受限站点与服务域名集（iOS 精简版）</p>
+              <div class="meta">
+                <span>998 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/proxy.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/proxy.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">广告与追踪拦截</span>
+                  <span class="cat">基础分流</span>
+                </div>
+                <span class="badge" style="background:#FEE2E2;color:#DC2626">REJECT</span>
+              </div>
+              <p class="desc">常见应用广告与追踪域名拦截（iOS 轻量版）</p>
+              <div class="meta">
+                <span>374 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/advertising.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/advertising.list">.list</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="top">
+                <div>
+                  <span class="name">局域网直连</span>
+                  <span class="cat">基础分流</span>
+                </div>
+                <span class="badge" style="background:#E9FBF0;color:#15803D">DIRECT</span>
+              </div>
+              <p class="desc">本地局域网域名、保留 IP 与 GEOIP,PRIVATE 直连</p>
+              <div class="meta">
+                <span>143 条规则（剪枝 -0）</span>
+                <div class="links">
+                  <a href="https://rules.oiilink.com/rules/lan.arrs">.arrs</a>
+                  <a href="https://rules.oiilink.com/rules/lan.list">.list</a>
+                </div>
+              </div>
+            </div>
+    </div>
+  </div>
+</body>
+</html>
